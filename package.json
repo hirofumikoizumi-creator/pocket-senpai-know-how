@@ -1,0 +1,44 @@
+{
+  "name": "pocket-senpai",
+  "version": "0.1.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start --dev-client",
+    "ios": "expo run:ios",
+    "prebuild": "expo prebuild",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run lint && npm run typecheck"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "56.0.15",
+    "@op-engineering/op-sqlite": "15.2.14",
+    "@react-native-rag/executorch": "0.9.0",
+    "@react-native-rag/op-sqlite": "0.9.0",
+    "expo": "56.0.12",
+    "expo-audio": "56.0.12",
+    "expo-constants": "56.0.18",
+    "expo-dev-client": "56.0.20",
+    "expo-image-picker": "56.0.18",
+    "expo-linking": "56.0.14",
+    "expo-router": "56.2.11",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "react-native": "0.86.0",
+    "react-native-executorch": "0.9.2",
+    "react-native-executorch-expo-resource-fetcher": "0.9.1",
+    "react-native-gesture-handler": "3.0.2",
+    "react-native-rag": "0.9.0",
+    "react-native-reanimated": "4.4.1",
+    "react-native-safe-area-context": "5.8.0",
+    "react-native-screens": "4.25.2",
+    "react-native-web": "0.21.2"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.17",
+    "eslint": "9.39.2",
+    "eslint-config-expo": "56.0.4",
+    "typescript": "6.0.3"
+  }
+}

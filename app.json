@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Pocket Senpai",
+    "slug": "pocket-senpai",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "pocketsenpai",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "jp.co.tanabe.pocketsenpai"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-dev-client"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
